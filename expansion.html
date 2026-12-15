@@ -28,13 +28,26 @@
 @media(max-width:720px){.head{align-items:flex-start;flex-direction:column}.phase{grid-template-columns:1fr;gap:8px}.grid{grid-template-columns:1fr}.main{padding:40px 0 55px}.hero{padding:25px}.foot{flex-direction:column}}
 .nav{align-items:center;gap:8px;flex-wrap:wrap}.nav>a{display:inline-flex;align-items:center;padding:9px 12px;border-radius:9px;white-space:nowrap;transition:background .2s,color .2s}.nav>a:hover,.nav>a[aria-current="page"]{background:#edf1ff;color:#315cf5}.lang-links{display:inline-flex;gap:4px;margin-right:4px}.lang-links a{font:800 11px 'DM Sans',sans-serif;padding:7px 8px;border-radius:7px;color:#68758d}.lang-links a:hover{background:#edf1ff;color:#315cf5}@media(max-width:720px){.nav{width:100%;gap:5px}.nav>a{padding:7px 9px;font-size:12px}}
 .site-dropdown-wrap{display:flex;align-items:center;gap:10px}.site-dropdown{position:relative;font-size:14px;font-weight:800;color:#52617a}.site-dropdown>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:9px;padding:10px 15px;border:1px solid #dfe6f2;border-radius:12px;background:#fff;box-shadow:0 5px 16px rgba(28,53,99,.06)}.site-dropdown>summary::-webkit-details-marker{display:none}.site-dropdown[open]>summary{color:var(--blue);border-color:#b9c9ff}.site-dropdown-panel{position:absolute;z-index:50;top:calc(100% + 9px);right:0;min-width:210px;padding:9px;background:#fff;border:1px solid #e4eaf3;border-radius:14px;box-shadow:0 16px 38px rgba(24,43,78,.14);display:grid;gap:3px}.site-dropdown-panel>a{display:block;padding:11px 12px;border-radius:9px;white-space:nowrap;color:#52617a}.site-dropdown-panel>a:hover,.site-dropdown-panel>a[aria-current=page]{background:#edf1ff;color:var(--blue)}.lang-links{display:inline-flex;gap:3px;margin:0}.lang-links a{padding:8px 9px;border-radius:8px;background:#f3f6fb}@media(max-width:720px){.head,.site-header{align-items:center;flex-direction:row}.site-dropdown-wrap{margin-right:auto;gap:6px}.site-dropdown>summary{padding:9px 11px}.lang-links a{padding:7px 6px;font-size:10px}}
+
+/* Responsive navigation: full links on desktop, three-line menu on mobile */
+.responsive-header{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.responsive-nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.35vw,20px);flex-wrap:nowrap;font-size:14px;font-weight:700;color:#5e6b83}
+.responsive-nav a{white-space:nowrap;transition:color .2s,background .2s}
+.responsive-nav a:hover,.responsive-nav a[aria-current="page"]{color:#315cf5}
+.mobile-menu{display:none;position:relative}
+.mobile-menu>summary{list-style:none;cursor:pointer;width:44px;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid #dfe6f2;border-radius:11px;background:#fff}
+.mobile-menu>summary::-webkit-details-marker{display:none}
+.mobile-menu>summary span{display:block;width:21px;height:2px;border-radius:2px;background:#263a61}
+.mobile-menu[open]>summary{border-color:#b9c9ff;background:#f7f9ff}
+.mobile-menu-panel{position:absolute;z-index:100;top:calc(100% + 9px);right:0;min-width:220px;padding:9px;background:#fff;border:1px solid #e4eaf3;border-radius:14px;box-shadow:0 16px 38px rgba(24,43,78,.14);display:grid;gap:3px}
+.mobile-menu-panel a{display:block;padding:11px 12px;border-radius:9px;white-space:nowrap;color:#52617a}
+.mobile-menu-panel a:hover,.mobile-menu-panel a[aria-current="page"]{background:#edf1ff;color:#315cf5}
+@media(max-width:760px){.responsive-header{flex-wrap:nowrap}.responsive-nav{display:none!important}.mobile-menu{display:block}.responsive-header .corp-dropdown-wrap,.responsive-header .site-dropdown-wrap{margin-right:auto;display:flex;align-items:center;gap:8px}.responsive-header .corp-lang,.responsive-header .lang-links{display:flex;gap:3px}}
+
 </style>
 </head>
 <body>
-<header class="head w">
-<a class="brand" href="index.html"><span class="mark">R</span>reward.</a>
-<div class="site-dropdown-wrap"><details class="site-dropdown"><summary aria-label="القائمة">القائمة <span aria-hidden="true">⌄</span></summary><div class="site-dropdown-panel"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html" aria-current="page">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a><a href="privacy.html">الخصوصية</a></div></details> <span class="lang-links"><a href="en.html">EN</a><a href="fr.html">FR</a></span></div>
-</header>
+<header class="head w responsive-header"><a class="brand" href="index.html"><span class="mark">R</span>reward.</a><nav class="responsive-nav" aria-label="Main navigation"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html" aria-current="page">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a><a href="privacy.html">الخصوصية</a></nav><div class="site-dropdown-wrap"><details class="mobile-menu"><summary aria-label="القائمة"><span></span><span></span><span></span></summary><nav class="mobile-menu-panel" aria-label="Mobile navigation"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html" aria-current="page">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a><a href="privacy.html">الخصوصية</a></nav></details><span class="lang-links"><a href="en.html">EN</a><a href="fr.html">FR</a></span></div></header>
 <main class="main w">
 <span class="k">الرؤية الاستراتيجية</span>
 <h1 class="h">من المغرب إلى <span style="color:#315cf5">أسواق العالم.</span></h1>
