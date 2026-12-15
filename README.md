@@ -19,3 +19,5 @@
 4. تحقق من إعدادات DNS وHTTPS والنطاق المخصص بعد النشر.
 
 Website deployment is automated through GitHub Actions on pushes to `main`.
+
+Mobile layout refinements were added for compact screens, touch targets, safe areas, and reduced hover behavior.
