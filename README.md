@@ -17,3 +17,5 @@
 2. أضف وسيلة تواصل رسمية للدعم.
 3. راجع سياسة الخصوصية وشروط الاستخدام قانونياً وحدّثهما وفق مزودي العروض والكيان المشغّل.
 4. تحقق من إعدادات DNS وHTTPS والنطاق المخصص بعد النشر.
+
+Website deployment is automated through GitHub Actions on pushes to `main`.
