@@ -39,7 +39,7 @@
     <a class="brand" href="#top" aria-label="Reward - الرئيسية"><span class="brand-mark">R</span><span>reward<span class="brand-dot">.</span></span></a>
     <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span></button>
     <nav class="main-nav" aria-label="القائمة الرئيسية">
-      <a href="#how">كيف يعمل؟</a><a href="#rewards">المكافآت</a><a href="#about">عن Reward</a><a href="#clarity">نصائح الاستخدام</a><a href="#faq">الأسئلة الشائعة</a><a href="support.html">مركز المساعدة</a><a href="en.html" lang="en">EN</a><a href="fr.html" lang="fr">FR</a>
+      <a href="#how">كيف يعمل؟</a><a href="#experience">جرّب التجربة</a><a href="#rewards">المكافآت</a><a href="#about">عن Reward</a><a href="#clarity">نصائح الاستخدام</a><a href="#faq">الأسئلة الشائعة</a><a href="support.html">مركز المساعدة</a><a href="en.html" lang="en">EN</a><a href="fr.html" lang="fr">FR</a>
       <a class="nav-cta" href="#download">اكتشف التطبيق <span>↗</span></a>
     </nav>
   </header>
@@ -60,10 +60,10 @@
           <div class="phone-content">
             <div class="app-mini-brand"><span class="mini-mark">R</span><span>reward</span><b>● ● ●</b></div>
             <p class="phone-greeting">مرحباً بك 👋</p><p class="phone-caption">رصيد نقاطك</p>
-            <div class="points-card"><strong>2,450</strong><span>نقطة <small>✦</small></span><div class="points-line"><i></i></div><small>استمر، أنت على الطريق الصحيح</small></div>
+            <div class="points-card"><strong>—</strong><span>نقطة <small>✦</small></span><div class="points-line"><i></i></div><small>استمر، أنت على الطريق الصحيح</small></div>
             <div class="phone-row-title"><b>اكتشف المهام</b><span>عرض الكل</span></div>
-            <div class="mini-task"><span class="task-icon purple">▶</span><span><b>شاهد واكتشف</b><small>مهمة قصيرة</small></span><strong>+25</strong></div>
-            <div class="mini-task"><span class="task-icon cyan">✦</span><span><b>شارك برأيك</b><small>استطلاع</small></span><strong>+60</strong></div>
+            <div class="mini-task"><span class="task-icon purple">▶</span><span><b>شاهد واكتشف</b><small>مهمة قصيرة</small></span><strong>حسب المهمة</strong></div>
+            <div class="mini-task"><span class="task-icon cyan">✦</span><span><b>شارك برأيك</b><small>استطلاع</small></span><strong>حسب المهمة</strong></div>
             <div class="mini-task"><span class="task-icon orange">✓</span><span><b>مهمتك اليومية</b><small>كل يوم فرصة جديدة</small></span><strong>+6</strong></div>
             <div class="phone-nav"><i>⌂</i><i>▦</i><i>◉</i><i>☺</i></div>
           </div>
@@ -83,6 +83,37 @@
         <article class="step-card reveal"><div class="step-number">01</div><div class="step-icon icon-blue">⌕</div><h3>اكتشف الفرص</h3><p>تصفح المهام والعروض المتاحة، واختر ما يناسبك من الفرص.</p><span class="step-arrow">↙</span></article>
         <article class="step-card reveal"><div class="step-number">02</div><div class="step-icon icon-violet">✦</div><h3>أنجز واجمع</h3><p>أكمل المهمة حسب تعليماتها، واجمع النقاط بعد التحقق من إنجازها.</p><span class="step-arrow">↙</span></article>
         <article class="step-card reveal"><div class="step-number">03</div><div class="step-icon icon-cyan">▣</div><h3>استبدل مكافأتك</h3><p>استخدم نقاطك لطلب تعبئة رصيد الهاتف وفق الخيارات المتاحة.</p><span class="step-arrow">↙</span></article>
+      </div>
+    </section>
+
+    <section class="live-demo section section-shell" id="experience">
+      <div class="section-heading reveal"><span class="section-kicker">قرّب الصورة</span><h2>شوف كيف كتخدم <span class="gradient-text">Reward.</span></h2><p>بدّل بين الشاشات واكتشف المراحل الأساسية داخل التطبيق، في تجربة توضيحية لا تستخدم حساباً حقيقياً ولا تمنح نقاطاً.</p></div>
+      <div class="demo-shell reveal">
+        <div class="demo-tabs" role="tablist" aria-label="شاشات تطبيق Reward">
+          <button class="demo-tab is-active" type="button" role="tab" aria-selected="true" data-demo="tasks">المهام <span>01</span></button>
+          <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="wallet">المحفظة <span>02</span></button>
+          <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="topup">التعبئة <span>03</span></button>
+          <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="invite">الإحالات <span>04</span></button>
+        </div>
+        <div class="demo-stage">
+          <div class="demo-copy" aria-live="polite">
+            <span class="demo-step-label" id="demo-label">01 / اكتشف الفرص</span>
+            <h3 id="demo-title">كل يوم، فرصة جديدة.</h3>
+            <p id="demo-description">تصفح المهام المتاحة، اقرأ تفاصيلها، واختر ما يناسبك. تختلف النقاط حسب المهمة وشروطها.</p>
+            <div class="demo-note"><span>i</span><span id="demo-note">لا تُعتمد النقاط إلا بعد التحقق من إنجاز المهمة.</span></div>
+          </div>
+          <div class="demo-screen" id="demo-screen">
+            <div class="demo-screen-top"><span class="demo-app-logo">R</span><b>reward.</b><span class="demo-screen-dots">•••</span></div>
+            <div class="demo-screen-body" id="demo-screen-body">
+              <div class="demo-greeting">المهام المتاحة <small>اكتشف فرصك</small></div>
+              <div class="demo-task-row"><span class="demo-task-icon blue">▶</span><span><b>مشاهدة فيديو</b><small>مهمة حسب التوفر</small></span><strong>نقاط</strong></div>
+              <div class="demo-task-row"><span class="demo-task-icon violet">✦</span><span><b>استطلاع رأي</b><small>شارك بوجهة نظرك</small></span><strong>نقاط</strong></div>
+              <div class="demo-task-row"><span class="demo-task-icon cyan">✓</span><span><b>المهمة اليومية</b><small>افتح التطبيق يومياً</small></span><strong>+6</strong></div>
+              <div class="demo-screen-foot">تختلف المهام حسب التوفر والأهلية</div>
+            </div>
+          </div>
+        </div>
+        <p class="demo-disclaimer">هذه محاكاة بصرية للتعريف بطريقة الاستخدام. لا تمثل رصيداً أو معاملة فعلية.</p>
       </div>
     </section>
 
