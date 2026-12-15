@@ -2,34 +2,116 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07152f">
-<meta name="description" content="شروط استخدام تطبيق Reward."><title>شروط الاستخدام — Reward</title>
+<meta name="description" content="شروط وأحكام استخدام تطبيق Reward، بما يشمل الحسابات والمهام والنقاط وطلبات المكافآت."><title>شروط وأحكام الاستخدام — Reward</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
 <style>
-/* Responsive navigation: full links on desktop, three-line menu on mobile */
 .responsive-header{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .responsive-nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.35vw,20px);flex-wrap:nowrap;font-size:14px;font-weight:700;color:#5e6b83}
-.responsive-nav a{white-space:nowrap;transition:color .2s,background .2s}
-.responsive-nav a:hover,.responsive-nav a[aria-current="page"]{color:#315cf5}
-.mobile-menu{display:none;position:relative}
-.mobile-menu>summary{list-style:none;cursor:pointer;width:44px;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid #dfe6f2;border-radius:11px;background:#fff}
-.mobile-menu>summary::-webkit-details-marker{display:none}
-.mobile-menu>summary span{display:block;width:21px;height:2px;border-radius:2px;background:#263a61}
-.mobile-menu[open]>summary{border-color:#b9c9ff;background:#f7f9ff}
-.mobile-menu-panel{position:absolute;z-index:100;top:calc(100% + 9px);right:0;min-width:220px;padding:9px;background:#fff;border:1px solid #e4eaf3;border-radius:14px;box-shadow:0 16px 38px rgba(24,43,78,.14);display:grid;gap:3px}
-.mobile-menu-panel a{display:block;padding:11px 12px;border-radius:9px;white-space:nowrap;color:#52617a}
-.mobile-menu-panel a:hover,.mobile-menu-panel a[aria-current="page"]{background:#edf1ff;color:#315cf5}
-@media(max-width:760px){.responsive-header{flex-wrap:nowrap}.responsive-nav{display:none!important}.mobile-menu{display:block}.responsive-header .corp-dropdown-wrap,.responsive-header .site-dropdown-wrap{margin-right:auto;display:flex;align-items:center;gap:8px}.responsive-header .corp-lang,.responsive-header .lang-links{display:flex;gap:3px}}
+.responsive-nav a{white-space:nowrap;transition:color .2s,background .2s}.responsive-nav a:hover{color:#315cf5}
+.mobile-menu{display:none;position:relative}.mobile-menu>summary{list-style:none;cursor:pointer;width:44px;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid #dfe6f2;border-radius:11px;background:#fff}.mobile-menu>summary::-webkit-details-marker{display:none}.mobile-menu>summary span{display:block;width:21px;height:2px;border-radius:2px;background:#263a61}
+.mobile-menu-panel{position:absolute;z-index:100;top:calc(100% + 9px);right:0;min-width:220px;padding:9px;background:#fff;border:1px solid #e4eaf3;border-radius:14px;box-shadow:0 16px 38px rgba(24,43,78,.14);display:grid;gap:3px}.mobile-menu-panel a{display:block;padding:11px 12px;border-radius:9px;white-space:nowrap;color:#52617a}.mobile-menu-panel a:hover{background:#edf1ff;color:#315cf5}
+@media(max-width:760px){.responsive-header{flex-wrap:nowrap}.responsive-nav{display:none!important}.mobile-menu{display:block}.responsive-header .site-dropdown-wrap{margin-right:auto;display:flex;align-items:center;gap:8px}}
+.legal-page{width:min(900px,calc(100% - 40px));margin:0 auto;padding:76px 0 90px}
+.legal-hero{padding:34px 38px;border:1px solid #e1e8f4;border-radius:24px;background:linear-gradient(135deg,#fff 0%,#edf2ff 100%);box-shadow:0 16px 45px rgba(31,54,103,.06);margin-bottom:26px}
+.legal-kicker{display:inline-flex;align-items:center;gap:8px;color:#315cf5;font-size:13px;font-weight:800}.legal-kicker:before{content:"";width:8px;height:8px;border-radius:50%;background:#49d9dc}
+.legal-hero h1{font-size:clamp(36px,6vw,54px);line-height:1.2;margin:13px 0 8px;font-weight:900;color:#101d39}.legal-hero p{margin:0;color:#66738c;font-size:15px;line-height:1.9;max-width:680px}
+.legal-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;color:#7a879d;font-size:12px}.legal-meta span{padding:7px 11px;background:#fff;border:1px solid #e4e9f2;border-radius:30px}
+.legal-content{background:#fff;border:1px solid #e5eaf2;border-radius:22px;padding:26px 38px;box-shadow:0 12px 35px rgba(31,54,103,.04)}
+.legal-content h2{font-size:20px;line-height:1.5;margin:30px 0 9px;color:#17284b}.legal-content h2:first-child{margin-top:5px}
+.legal-content p,.legal-content li{font-size:14px;line-height:2;color:#64718a}.legal-content p{margin:0 0 12px}.legal-content ul{padding-right:22px;margin:8px 0 16px}.legal-content li{padding-right:3px;margin:4px 0}
+.legal-content a{color:#315cf5;text-decoration:underline;text-underline-offset:3px}
+.legal-callout{padding:16px 18px;margin:18px 0;background:#f1f5ff;border-right:3px solid #315cf5;border-radius:12px;color:#53627d;font-size:13px;line-height:1.9}
+.legal-contact{margin-top:24px;padding:19px 21px;border-radius:15px;background:#101d39;color:#fff}.legal-contact strong{display:block;margin-bottom:5px;font-size:16px}.legal-contact p{color:#c3cee2;margin:0}.legal-contact a{color:#8ce9e5}
+.legal-disclaimer{margin-top:18px;padding:14px 17px;border:1px dashed #d5deed;border-radius:12px;color:#7b879b;font-size:12px;line-height:1.9}
+@media(max-width:760px){.legal-page{width:calc(100% - 28px);padding:38px 0 58px}.legal-hero{padding:25px 21px;border-radius:18px}.legal-hero p{font-size:13px}.legal-content{padding:19px 20px;border-radius:17px}.legal-content h2{font-size:17px;margin-top:25px}.legal-content p,.legal-content li{font-size:13px}.legal-meta{font-size:11px}}
 </style>
-</head><body><header class="site-header responsive-header"><a class="brand" href="index.html"><span class="brand-mark">R</span><span>reward<span class="brand-dot">.</span></span></a><nav class="responsive-nav" aria-label="Main navigation"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a></nav><div class="site-dropdown-wrap"><details class="mobile-menu"><summary aria-label="القائمة"><span></span><span></span><span></span></summary><nav class="mobile-menu-panel" aria-label="Mobile navigation"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a></nav></details></div></header>
-<main class="section section-shell legal-page"><span class="section-kicker">استخدام مسؤول وواضح</span><h1>شروط الاستخدام</h1><p class="legal-updated">آخر تحديث: 15 ديسمبر 2026</p>
-<p>مرحباً بك في Reward. باستخدام التطبيق أو الموقع، فإنك توافق على هذه الشروط. يرجى قراءتها بعناية قبل استخدام المهام أو طلب المكافآت.</p>
-<h2>1. طبيعة الخدمة</h2><p>Reward تطبيق مكافآت يتيح للمستخدمين المؤهلين استكشاف مهام وعروض، وجمع نقاط عند إتمام المتطلبات والتحقق من الإنجاز، ثم استخدام النقاط لطلب المكافآت المتاحة داخل التطبيق، ومنها تعبئة رصيد الهاتف في المغرب.</p>
-<h2>2. الحساب والمسؤولية</h2><p>يجب تقديم معلومات صحيحة والحفاظ على سرية بيانات الدخول. يتحمل صاحب الحساب مسؤولية النشاط الذي يتم من خلاله، ويجب عدم إنشاء حسابات متعددة بقصد إساءة استخدام العروض أو نظام المكافآت.</p>
-<h2>3. المهام والعروض</h2><p>تختلف شروط كل مهمة أو عرض وقيمة النقاط المرتبطة به. يجب قراءة التعليمات واستيفاؤها كاملة. قد يتطلب اعتماد الإنجاز تحققاً من التطبيق أو مزود العرض، ولا يعني بدء المهمة أو إكمال خطواتها الظاهرة بالضرورة اعتماد المكافأة فوراً.</p>
-<h2>4. النقاط والمكافآت</h2><p>النقاط وحدات داخل التطبيق وليست نقوداً أو وديعة بنكية ولا يمكن تحويلها إلى نقد إلا إذا أعلن التطبيق صراحة عن خيار كهذا. تتحدد إمكانية الاستبدال وفق الرصيد المتاح والحدود والخيارات الظاهرة في التطبيق. قد يتم حجز النقاط مؤقتاً أثناء معالجة طلب مكافأة، وتُعرض حالة الطلب داخل التطبيق.</p>
-<h2>5. الاستخدام المحظور</h2><p>يُمنع استخدام وسائل آلية أو معلومات مضللة أو حسابات متعددة أو أي أسلوب للتحايل على شروط المهام أو مزودي العروض. يجوز تقييد الحساب أو رفض الإنجازات غير المؤهلة عند وجود مؤشرات موثوقة على إساءة الاستخدام، مع مراعاة القوانين المعمول بها.</p>
-<h2>6. توفر الخدمة والتغييرات</h2><p>قد تتغير المهام والعروض والمكافآت حسب التوفر وشروط مزوديها. لا نضمن توفر عرض معين بصورة دائمة. وقد نحدّث التطبيق أو نوقف بعض الوظائف مؤقتاً لأسباب تقنية أو أمنية أو تشغيلية.</p>
-<h2>7. مسؤولية الأطراف الخارجية</h2><p>قد تخضع بعض العروض لشروط مستقلة يضعها مزودوها. تقع مسؤولية قراءة تلك الشروط والالتزام بها على المستخدم، ولا يعني ظهور عرض داخل التطبيق وجود شراكة حصرية أو تأييد من العلامة التجارية صاحبة العرض.</p>
-<h2>8. التواصل والتعديلات</h2><p>للاستفسارات أو الشكاوى المتعلقة بالحساب أو المكافآت، استخدم قناة الدعم المتاحة داخل التطبيق. قد يتم تحديث هذه الشروط عند الحاجة، وتُنشر النسخة الأحدث في هذه الصفحة.</p>
-<p class="legal-note">هذه الشروط مسودة تعريفية أولية، ويجب مراجعتها قانونياً وتخصيصها وفق الكيان القانوني وبلد التشغيل ومزودي العروض قبل الإطلاق التجاري.</p>
-</main><footer class="site-footer section-shell"><a class="brand" href="index.html"><span class="brand-mark">R</span><span>reward<span class="brand-dot">.</span></span></a><div class="footer-links"><a href="privacy.html">سياسة الخصوصية</a><a href="index.html">الرئيسية</a></div><span class="copyright">© 2026 Reward. جميع الحقوق محفوظة.</span></footer></body></html>
+</head>
+<body>
+<header class="site-header responsive-header">
+<a class="brand" href="index.html" aria-label="Reward - الصفحة الرئيسية"><span class="brand-mark">R</span><span>reward<span class="brand-dot">.</span></span></a>
+<nav class="responsive-nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a></nav>
+<div class="site-dropdown-wrap"><details class="mobile-menu"><summary aria-label="فتح القائمة"><span></span><span></span><span></span></summary><nav class="mobile-menu-panel" aria-label="قائمة الهاتف"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="expansion.html">خطة التوسع</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">اتصل بنا</a></nav></details></div>
+</header>
+<main class="legal-page">
+<section class="legal-hero"><span class="legal-kicker">اتفاق واضح لاستخدام مسؤول</span><h1>شروط وأحكام الاستخدام</h1><p>توضح هذه الشروط القواعد المنظمة لاستخدام تطبيق Reward وموقعه، بما في ذلك الحسابات والمهام والنقاط وطلبات المكافآت. يرجى قراءتها بعناية قبل استخدام الخدمة.</p><div class="legal-meta"><span>آخر تحديث: 15 ديسمبر 2026</span><span>Reward</span></div></section>
+<article class="legal-content">
+<h2>1. الموافقة على الشروط</h2>
+<p>باستخدام تطبيق Reward أو الموقع أو أي خدمة مرتبطة بهما، فإنك تقر بأنك قرأت هذه الشروط وفهمتها ووافقت على الالتزام بها. إذا لم توافق عليها، يرجى التوقف عن استخدام الخدمة. وتشكل هذه الشروط مع سياسة الخصوصية الإطار المنظم لاستخدام Reward.</p>
+
+<h2>2. طبيعة الخدمة</h2>
+<p>Reward تطبيق مكافآت يتيح للمستخدمين استكشاف المهام والعروض المتاحة، وإكمال المتطلبات المحددة لكل منها، وجمع النقاط بعد التحقق من الإنجاز. ويمكن استخدام النقاط لطلب المكافآت المعروضة والمتاحة فعلياً داخل التطبيق وقت تقديم الطلب.</p>
+<p>قد تختلف المهام والعروض والمكافآت بحسب البلد والتوفر وشروط مزودي العروض. ويُعتد دائماً بالمعلومات والشروط الموضحة داخل التطبيق عند تنفيذ المهمة أو تقديم طلب الاستبدال.</p>
+
+<h2>3. الأهلية وإنشاء الحساب</h2>
+<ul>
+<li>يجب أن تكون مؤهلاً لاستخدام الخدمة وفق القوانين المعمول بها في بلدك، وأن تستوفي أي متطلبات عمرية يحددها التطبيق أو مزود العرض.</li>
+<li>يجب تقديم معلومات صحيحة وحديثة وعدم انتحال شخصية أي شخص آخر.</li>
+<li>أنت مسؤول عن الحفاظ على سرية بيانات تسجيل الدخول وعن الأنشطة التي تتم من خلال حسابك.</li>
+<li>إذا اشتبهت في وصول غير مصرح به إلى حسابك، يرجى إبلاغنا عبر البريد الإلكتروني الموضح في نهاية هذه الصفحة.</li>
+</ul>
+
+<h2>4. المهام والعروض والتحقق من الإنجاز</h2>
+<p>لكل مهمة أو عرض شروطه الخاصة، بما في ذلك خطوات التنفيذ والبلد المؤهل والمدة وقيمة النقاط. تقع على المستخدم مسؤولية قراءة هذه الشروط قبل البدء والالتزام بها كاملة.</p>
+<ul>
+<li>قد يعتمد احتساب الإنجاز على بيانات التحقق التي يرسلها مزود العرض أو الجهة المعلنة.</li>
+<li>بدء المهمة أو إكمال خطواتها الظاهرة لا يعني بالضرورة اعتمادها فوراً أو ضمان منح النقاط.</li>
+<li>قد يتأخر التحقق بسبب إجراءات مزود العرض أو لأسباب تقنية خارجة عن سيطرة Reward.</li>
+<li>لا يمكن اعتماد الإنجاز إذا لم تتحقق شروط العرض أو تعذر التحقق منه بصورة موثوقة.</li>
+</ul>
+
+<h2>5. النقاط واحتسابها</h2>
+<p>النقاط رصيد افتراضي داخل Reward مخصص للاستبدال وفق الخيارات المتاحة في التطبيق. وهي ليست نقوداً أو وديعة أو حساباً مصرفياً، ولا تمنح حقاً في سحب مبلغ نقدي.</p>
+<p>تظهر قيمة النقاط والرصيد في حساب المستخدم. ويجوز تصحيح الرصيد إذا ثبت وجود خطأ تقني أو تكرار في التسجيل أو إلغاء لإنجاز من مزود العرض، على أن يكون التصحيح مرتبطاً بالعملية المعنية وبما تسمح به القوانين المطبقة.</p>
+
+<h2>6. طلب المكافآت واستلامها</h2>
+<p>يمكن للمستخدم تقديم طلب استبدال عندما يستوفي الحد الأدنى والمتطلبات الموضحة داخل التطبيق، وتظل جميع الطلبات خاضعة للتحقق والتوفر.</p>
+<ul>
+<li>قد يُحجز عدد النقاط المطلوب مؤقتاً أثناء مراجعة الطلب.</li>
+<li>تُعرض حالة الطلب أو أي معلومات لازمة لاستكماله داخل التطبيق متى توفرت.</li>
+<li>قد يُرفض الطلب أو يُطلب توضيح إضافي إذا كانت البيانات غير مكتملة أو تعذر التحقق من الأهلية.</li>
+<li>تختلف مدة المعالجة بحسب نوع المكافأة ومزودها والظروف التشغيلية.</li>
+</ul>
+<div class="legal-callout">تقتصر المكافآت التي يمكن طلبها على الخيارات الظاهرة والمتاحة داخل التطبيق وقت تقديم الطلب. ولا يُعد ذكر أي نوع من المكافآت في مواد تعريفية أو إعلانية دليلاً على توفره ما لم يظهر كخيار قابل للطلب داخل التطبيق.</div>
+
+<h2>7. الاستخدام المقبول والأنشطة المحظورة</h2>
+<p>يجب استخدام Reward بطريقة قانونية وعادلة. ويُحظر على المستخدم، على سبيل المثال لا الحصر:</p>
+<ul>
+<li>إنشاء حسابات متعددة أو استخدام هويات أو بيانات غير صحيحة للتحايل على حدود العروض.</li>
+<li>استخدام الروبوتات أو البرامج الآلية أو المحاكاة أو أي وسيلة للتلاعب بإثبات الإنجاز.</li>
+<li>استغلال الأخطاء التقنية أو محاولة الوصول غير المصرح به إلى التطبيق أو حسابات الآخرين أو أنظمته.</li>
+<li>التلاعب بالإحالات أو المعاملات أو طلبات المكافآت، أو تشجيع الآخرين على مخالفة شروط مزود العرض.</li>
+<li>استخدام الخدمة بما يخالف القانون أو حقوق الغير أو شروط الجهات الخارجية.</li>
+</ul>
+
+<h2>8. المراجعة وتعليق الحساب</h2>
+<p>عند وجود مؤشرات موثوقة على الاحتيال أو إساءة الاستخدام أو مخالفة هذه الشروط، يجوز لنا مراجعة النشاط المرتبط به واتخاذ إجراء متناسب، مثل تعليق طلب محدد مؤقتاً للتحقق، أو رفض إنجاز غير مؤهل، أو تقييد الحساب أو إيقافه عند الضرورة.</p>
+<p>نسعى إلى أن تستند هذه الإجراءات إلى معلومات ذات صلة وألا تتجاوز ما يلزم لمعالجة المخالفة، مع مراعاة حقوق المستخدم والقوانين المطبقة. ويمكن للمستخدم التواصل لتقديم توضيح أو الاعتراض على خطأ محتمل.</p>
+
+<h2>9. مزودو العروض والخدمات الخارجية</h2>
+<p>قد تتضمن الخدمة عروضاً أو روابط أو خدمات يقدمها أطراف خارجية، وقد تخضع مشاركتك فيها لشروط وسياسات مستقلة يحددها ذلك الطرف. لا تتحكم Reward في جميع أنظمة الأطراف الخارجية أو قرارات التحقق الخاصة بها، ولا نضمن استمرار أي عرض أو توفره في كل وقت.</p>
+<p>ظهور علامة تجارية أو عرض داخل التطبيق لا يعني بالضرورة وجود رعاية أو شراكة حصرية أو اعتماد رسمي من مالك العلامة، ما لم يذكر ذلك صراحة.</p>
+
+<h2>10. الملكية الفكرية</h2>
+<p>تعود حقوق التطبيق والموقع واسمهما وتصميمهما ونصوصهما وعناصرهما المرئية، ما لم يذكر خلاف ذلك، إلى أصحابها أو المرخص لهم. ولا يجوز نسخها أو إعادة نشرها أو استغلالها تجارياً دون إذن مسبق، باستثناء ما يسمح به القانون.</p>
+
+<h2>11. توفر الخدمة والتحديثات</h2>
+<p>نسعى إلى إبقاء الخدمة متاحة وتحسينها، لكننا لا نضمن التشغيل دون انقطاع أو خلو الخدمة من الأخطاء. وقد نجري تحديثات أو صيانة أو نوقف ميزة مؤقتاً لأسباب تقنية أو أمنية أو تشغيلية. كما قد تتغير المهام والعروض والمكافآت وفق التوفر وشروط مزوديها.</p>
+
+<h2>12. حدود المسؤولية</h2>
+<p>نبذل عناية معقولة لتشغيل الخدمة وتقديم معلومات واضحة، لكننا لا نتحمل المسؤولية عن انقطاع الاتصالات أو أعطال الأجهزة أو تأخر مزودي العروض أو أي ظروف خارجة عن سيطرتنا، وذلك في الحدود التي يسمح بها القانون. ولا تهدف هذه الشروط إلى استبعاد أي مسؤولية لا يجوز استبعادها قانوناً.</p>
+
+<h2>13. الخصوصية والبيانات</h2>
+<p>تتم معالجة البيانات الشخصية وفق سياسة الخصوصية المنشورة على الموقع. باستخدامك للخدمة، فإنك تقر بأنك اطلعت على تلك السياسة، بما في ذلك أنواع البيانات المستخدمة وأغراض المعالجة ووسائل التواصل المتعلقة بالخصوصية.</p>
+
+<h2>14. التعديلات وإنهاء الاستخدام</h2>
+<p>قد نحدّث هذه الشروط عند الحاجة. وتنشر النسخة المعدلة في هذه الصفحة مع تحديث تاريخ المراجعة. ويُعد استمرار استخدام الخدمة بعد نشر التعديلات موافقة عليها بالقدر الذي يسمح به القانون. ويمكنك التوقف عن استخدام التطبيق في أي وقت، مع مراعاة الطلبات أو الالتزامات القائمة.</p>
+
+<h2>15. القانون وحقوق المستخدم</h2>
+<p>تُفسر هذه الشروط وتُطبق وفق القوانين الواجبة التطبيق. ولا تنتقص أي مادة فيها من الحقوق القانونية الإلزامية التي يتمتع بها المستخدم بموجب القوانين المعمول بها في محل إقامته.</p>
+
+<div class="legal-contact"><strong>للاستفسارات المتعلقة بهذه الشروط</strong><p>يمكنك مراسلتنا عبر البريد الإلكتروني: <a href="mailto:contact@rewardapp.online">contact@rewardapp.online</a></p></div>
+<div class="legal-disclaimer">هذه صياغة عامة للمعلومات وتنظيم الاستخدام، وليست استشارة قانونية. ينبغي مراجعتها من مختص قانوني قبل اعتمادها نهائياً، مع استكمال بيانات الجهة المالكة والعنوان القانوني وبلد الاختصاص عند تحديدها.</div>
+</article>
+</main>
+<footer class="site-footer section-shell"><a class="brand" href="index.html"><span class="brand-mark">R</span><span>reward<span class="brand-dot">.</span></span></a><div class="footer-links"><a href="privacy.html">سياسة الخصوصية</a><a href="index.html">الرئيسية</a></div><span class="copyright">© 2026 Reward. جميع الحقوق محفوظة.</span></footer>
+</body></html>
