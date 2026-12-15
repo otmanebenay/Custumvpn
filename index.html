@@ -3,149 +3,164 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f7fb">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#101d39">
+  <meta name="description" content="Reward تطبيق مكافآت لنظام Android يستهدف المستخدمين في المغرب. تعرّف على التطبيق وفرص التعاون مع شبكات CPI وOfferwall.">
   <meta name="robots" content="index,follow">
-  <meta name="author" content="Reward">
-  <meta name="description" content="Reward — اكتشف المهام والعروض، واجمع النقاط، واستبدلها بمكافآت تعبئة رصيد الهاتف في المغرب.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Reward — كل خطوة تقرّبك من المكافأة">
-  <meta property="og:description" content="اكتشف المهام، واجمع النقاط، واجعل إنجازاتك تقرّبك من مكافأتك.">
+  <meta property="og:title" content="Reward | تطبيق مكافآت للسوق المغربي">
+  <meta property="og:description" content="منصة مكافآت على Android تربط المستخدمين بالمهام والعروض المؤهلة.">
   <meta property="og:image" content="https://rewardapp.online/og-image.svg">
   <meta property="og:url" content="https://rewardapp.online/">
-  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://rewardapp.online/">
   <link rel="alternate" hreflang="ar" href="https://rewardapp.online/">
   <link rel="alternate" hreflang="en" href="https://rewardapp.online/en.html">
   <link rel="alternate" hreflang="fr" href="https://rewardapp.online/fr.html">
-  <link rel="alternate" hreflang="x-default" href="https://rewardapp.online/">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Reward","applicationCategory":"LifestyleApplication","operatingSystem":"Android","inLanguage":"ar","description":"اكتشف المهام والعروض واجمع النقاط واستبدلها بمكافآت تعبئة الهاتف في المغرب.","url":"https://rewardapp.online/"}</script>
-  <title>Reward — كل خطوة تقرّبك من المكافأة</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <title>Reward | تطبيق مكافآت للسوق المغربي</title>
+  <style>
+    :root{--corp-ink:#101d39;--corp-muted:#68758d;--corp-blue:#315cf5;--corp-cyan:#50dce0;--corp-bg:#f5f7fb}
+    body{background:#fff;color:var(--corp-ink);font-family:'Tajawal',sans-serif}
+    .corp-wrap{width:min(1080px,calc(100% - 44px));margin:auto}
+    .corp-header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8edf5}
+    .corp-brand{display:flex;align-items:center;gap:10px;font:900 25px 'DM Sans',sans-serif;letter-spacing:-1px}
+    .corp-mark{width:38px;height:38px;border-radius:12px;background:var(--corp-blue);color:#fff;display:grid;place-items:center;font-size:23px}
+    .corp-brand span:last-child{color:var(--corp-blue)}
+    .corp-nav{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700;color:#5e6b83}
+    .corp-nav a:hover{color:var(--corp-blue)}
+    .corp-lang{direction:ltr;border-right:1px solid #e1e7f0;padding-right:18px;display:flex;gap:12px}
+    .corp-lang a{font:800 11px 'DM Sans',sans-serif}
+    .corp-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 20px;border-radius:11px;background:var(--corp-blue);color:white!important;font-weight:800;box-shadow:0 9px 24px #315cf526}
+    .corp-hero{padding:90px 0 82px;display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+    .corp-kicker{display:inline-flex;align-items:center;gap:9px;color:var(--corp-blue);font-weight:800;font-size:14px}
+    .corp-kicker:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--corp-cyan)}
+    .corp-hero h1{font-size:clamp(39px,5vw,62px);line-height:1.2;letter-spacing:-1.5px;margin:20px 0}
+    .corp-hero h1 em,.corp-section h2 em{font-style:normal;color:var(--corp-blue)}
+    .corp-lead{font-size:19px;line-height:1.9;color:var(--corp-muted);max-width:570px;margin:0 0 27px}
+    .corp-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .corp-secondary{padding:13px 19px;border:1px solid #dfe6f0;border-radius:11px;font-weight:800}
+    .corp-visual{min-height:350px;border-radius:28px;background:linear-gradient(145deg,#101d39,#1c3470);padding:30px;position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;justify-content:center}
+    .corp-visual:before,.corp-visual:after{content:'';position:absolute;border:1px solid #ffffff20;border-radius:50%;width:310px;height:310px}
+    .corp-visual:after{width:420px;height:420px}
+    .corp-app{position:relative;z-index:1;width:min(270px,90%);padding:22px;border-radius:22px;background:#fff;color:var(--corp-ink);box-shadow:0 25px 70px #0005;transform:rotate(-3deg)}
+    .corp-app-head{display:flex;justify-content:space-between;align-items:center;font:800 14px 'DM Sans',sans-serif}
+    .corp-app-logo{width:29px;height:29px;background:var(--corp-blue);color:white;border-radius:9px;display:grid;place-items:center}
+    .corp-app-greeting{font-size:13px;color:var(--corp-muted);margin:22px 0 12px}
+    .corp-balance{padding:17px;border-radius:14px;background:#edf2ff}
+    .corp-balance small{color:#697895}.corp-balance strong{display:block;font:800 27px 'DM Sans',sans-serif;margin-top:8px}
+    .corp-task{display:flex;align-items:center;gap:11px;padding:13px 0;border-bottom:1px solid #edf0f5;font-size:12px}
+    .corp-task i{font-style:normal;width:30px;height:30px;border-radius:9px;background:#e8edff;color:var(--corp-blue);display:grid;place-items:center}
+    .corp-task b{margin-right:auto;color:var(--corp-blue)}
+    .corp-section{padding:74px 0}
+    .corp-section.soft{background:var(--corp-bg)}
+    .corp-section-head{max-width:650px;margin-bottom:34px}
+    .corp-eyebrow{font-size:13px;color:var(--corp-blue);font-weight:900}
+    .corp-section h2{font-size:clamp(30px,4vw,43px);line-height:1.3;margin:12px 0}
+    .corp-section-head p,.corp-card p{color:var(--corp-muted);line-height:1.9;margin:0}
+    .corp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .corp-card{background:#fff;border:1px solid #e7ecf4;border-radius:17px;padding:24px}
+    .corp-number{font:800 13px 'DM Sans',sans-serif;color:var(--corp-blue);display:block;margin-bottom:25px}
+    .corp-card h3{font-size:20px;margin:0 0 9px}
+    .corp-partner{background:#101d39;color:#fff;border-radius:24px;padding:42px;display:grid;grid-template-columns:1fr auto;gap:35px;align-items:center}
+    .corp-partner .corp-eyebrow{color:var(--corp-cyan)}
+    .corp-partner h2{font-size:clamp(27px,4vw,39px);margin:12px 0}
+    .corp-partner p{color:#c5cee0;line-height:1.9;max-width:650px;margin:0}
+    .corp-partner .corp-btn{background:var(--corp-cyan);color:#10203d!important;white-space:nowrap;box-shadow:none}
+    .corp-note{font-size:13px;color:var(--corp-muted);line-height:1.8;margin-top:22px}
+    .corp-footer{padding:30px 0 36px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--corp-muted);font-size:13px}
+    .corp-footer-links{display:flex;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.corp-header{height:auto;min-height:72px;flex-wrap:wrap;padding:14px 0}.corp-nav{width:100%;padding:13px 0 3px;gap:16px;flex-wrap:wrap;font-size:13px}.corp-hero{grid-template-columns:1fr;padding:58px 0;gap:35px}.corp-visual{min-height:310px}.corp-grid{grid-template-columns:1fr}.corp-partner{grid-template-columns:1fr;padding:28px}.corp-footer{align-items:flex-start;flex-direction:column}.corp-section{padding:55px 0}}
+    @media(prefers-reduced-motion:no-preference){.corp-btn,.corp-secondary{transition:transform .2s,box-shadow .2s}.corp-btn:hover,.corp-secondary:hover{transform:translateY(-2px)}}
+  </style>
 </head>
 <body>
-  <div class="scroll-progress"><span></span></div>
-  <header class="header" id="top">
-    <a class="brand" href="#top" aria-label="Reward الرئيسية"><span class="brand-symbol">R</span><span>reward<span class="brand-period">.</span></span></a>
-    <button class="menu-button" aria-label="فتح القائمة" aria-expanded="false"><i></i><i></i></button>
-    <nav class="navigation" aria-label="القائمة الرئيسية">
-      <a href="#how">طريقة العمل</a><a href="#inside">اكتشف التطبيق</a><a href="#rewards">المكافآت</a><a href="#faq">الأسئلة</a><a href="support.html">المساعدة</a>
-      <div class="language-links"><a href="en.html" lang="en">EN</a><a href="fr.html" lang="fr">FR</a></div>
-      <a class="nav-button" href="#download">اكتشف Reward <span>↗</span></a>
+  <header class="corp-header corp-wrap">
+    <a class="corp-brand" href="#top" aria-label="Reward"><span class="corp-mark">R</span><span>reward<span>.</span></span></a>
+    <nav class="corp-nav" aria-label="التنقل">
+      <a href="#about">عن التطبيق</a>
+      <a href="#how">آلية العمل</a>
+      <a href="#partners">الشراكات</a>
+      <a href="support.html">مركز المساعدة</a>
+      <span class="corp-lang"><a href="en.html">EN</a><a href="fr.html">FR</a></span>
     </nav>
   </header>
 
-  <main>
-    <section class="hero wrap">
-      <div class="hero-content reveal">
-        <div class="availability"><span></span> عالم من الفرص في تطبيق واحد</div>
-        <h1>كل خطوة<br>تقرّبك من <em>المكافأة.</em></h1>
-        <p class="hero-description">اكتشف المهام والعروض المتاحة، وأنجز ما يناسبك، واجمع النقاط، ثم استخدمها لطلب تعبئة رصيد هاتفك عبر Reward.</p>
-        <div class="hero-buttons"><a class="button button-blue" href="#how">اكتشف طريقة العمل <b>←</b></a><a class="button button-quiet" href="#inside"><span class="play-icon">▶</span> استكشف التطبيق</a></div>
-        <div class="hero-footnote"><span class="mini-avatars"><i>R</i><i>✦</i><i>✓</i></span><span>تجربة بسيطة وواضحة، صُممت لتسهيل استخدامك.</span></div>
-      </div>
-      <div class="hero-art reveal" aria-label="تصور توضيحي لواجهة تطبيق Reward">
-        <div class="art-blob blob-blue"></div><div class="art-blob blob-cyan"></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="app-window">
-          <div class="app-top"><div class="app-brand"><span class="app-r">R</span><b>reward.</b></div><span class="app-menu">•••</span></div>
-          <div class="app-welcome"><div><small>مرحباً بك 👋</small><b>ما المهمة التي ستنجزها اليوم؟</b></div><span class="profile-dot">R</span></div>
-          <div class="balance-card"><div class="balance-head"><span>رصيد النقاط</span><span class="balance-star">✦</span></div><strong>••••</strong><small>رصيدك الحقيقي يظهر داخل حسابك</small><div class="balance-decoration"></div></div>
-          <div class="app-section-title"><b>فرص متاحة لك</b><span>عرض الكل ↗</span></div>
-          <div class="app-task"><span class="task-symbol task-purple">▶</span><span><b>شاهد واكتشف</b><small>مهمة حسب التوفر</small></span><strong>نقاط</strong></div>
-          <div class="app-task"><span class="task-symbol task-green">✳</span><span><b>شارك برأيك</b><small>استطلاع رأي</small></span><strong>نقاط</strong></div>
-          <div class="app-task"><span class="task-symbol task-orange">✓</span><span><b>المهمة اليومية</b><small>افتح التطبيق يومياً</small></span><strong>+6</strong></div>
-          <div class="app-bottom"><span>⌂</span><span>▦</span><span class="active">◉</span><span>☺</span></div>
+  <main id="top">
+    <section class="corp-hero corp-wrap">
+      <div>
+        <span class="corp-kicker">تطبيق مكافآت موجّه للسوق المغربي</span>
+        <h1>تعرّف على <em>Reward</em><br>منصة مهام ومكافآت.</h1>
+        <p class="corp-lead">Reward تطبيق Android يتيح للمستخدمين في المغرب اكتشاف المهام والعروض المؤهلة، وجمع النقاط عند إكمالها، ثم استخدام النقاط لطلب مكافآت تعبئة رصيد الهاتف.</p>
+        <div class="corp-actions">
+          <a class="corp-btn" href="#partners">فرص التعاون التجاري <span>←</span></a>
+          <a class="corp-secondary" href="#how">كيف يعمل التطبيق؟</a>
         </div>
-        <div class="float-chip chip-task"><span>✦</span><div><b>أنجز مهمة</b><small>واجمع المزيد من النقاط</small></div></div>
-        <div class="float-chip chip-reward"><span>↗</span><div><b>اقترب من مكافأتك</b><small>لنقاطك قيمة</small></div></div>
-        <span class="art-spark spark-a">✳</span><span class="art-spark spark-b">✦</span>
       </div>
-      <a class="hero-scroll" href="#how"><span></span> انتقل إلى الأسفل واكتشف</a>
-    </section>
-
-    <section class="ticker" aria-label="مراحل Reward"><div class="ticker-track"><span>اكتشف الفرص</span><b>✳</b><span>أنجز المهام</span><b>✳</b><span>اجمع النقاط</span><b>✳</b><span>استبدل المكافآت</span><b>✳</b><span>اكتشف الفرص</span><b>✳</b><span>أنجز المهام</span><b>✳</b><span>اجمع النقاط</span><b>✳</b><span>استبدل المكافآت</span><b>✳</b></div></section>
-
-    <section class="section wrap" id="how">
-      <div class="section-intro reveal"><span class="eyebrow">طريقة العمل</span><h2>من أول مهمة<br>حتى <em>المكافأة.</em></h2><p>رحلتك مع Reward واضحة: اختر المهمة، وأنجزها، واستفد من النقاط التي تجمعها.</p></div>
-      <div class="steps">
-        <article class="step step-a reveal"><span class="step-index">01</span><div class="step-art search-art"><span>⌕</span><i>✦</i><b>؟</b></div><h3>ابحث عن فرصتك</h3><p>اكتشف المهام والعروض المتاحة، واختر ما يناسبك.</p><span class="step-caption">DISCOVER</span></article>
-        <article class="step step-b reveal"><span class="step-index">02</span><div class="step-art check-art"><span>✓</span><i>+6</i><b>✳</b></div><h3>أكمل المهمة</h3><p>اتبع التعليمات وأكمل المهمة. تُضاف النقاط بعد التحقق من إنجازها.</p><span class="step-caption">COMPLETE</span></article>
-        <article class="step step-c reveal"><span class="step-index">03</span><div class="step-art gift-art"><span>✧</span><i>R</i><b>↗</b></div><h3>استفد من نقاطك</h3><p>عندما يصبح رصيدك كافياً، قدّم طلباً لتعبئة رصيد هاتفك.</p><span class="step-caption">REDEEM</span></article>
+      <div class="corp-visual" role="img" aria-label="تصميم توضيحي لواجهة تطبيق Reward">
+        <div class="corp-app">
+          <div class="corp-app-head"><span style="display:flex;align-items:center;gap:8px"><i class="corp-app-logo">R</i> reward.</span><span>•••</span></div>
+          <div class="corp-app-greeting">مرحباً بك في Reward</div>
+          <div class="corp-balance"><small>رصيد النقاط</small><strong>••••</strong></div>
+          <div class="corp-task"><i>✓</i><span>مهام وعروض متاحة</span><b>اكتشف</b></div>
+          <div class="corp-task"><i>✦</i><span>أنجز واجمع النقاط</span><b>نقاط</b></div>
+          <div class="corp-task"><i>R</i><span>مكافآت تعبئة الهاتف</span><b>طلب</b></div>
+        </div>
       </div>
     </section>
 
-    <section class="inside-section" id="inside">
-      <div class="wrap inside-wrap">
-        <div class="inside-heading reveal"><span class="eyebrow eyebrow-light">جولة داخل Reward</span><h2>اكتشف<br><em>التطبيق.</em></h2><p>تعرّف على أقسام التطبيق وطريقة استخدامها.</p><div class="inside-hint"><span>↙</span> اختر أحد الأقسام لتغيير المعاينة</div></div>
-        <div class="interactive-demo reveal">
-          <div class="demo-menu" role="tablist" aria-label="مراحل تطبيق Reward">
-            <button class="demo-choice selected" type="button" role="tab" aria-selected="true" data-view="tasks"><span>01</span> المهام <b>↙</b></button>
-            <button class="demo-choice" type="button" role="tab" aria-selected="false" data-view="wallet"><span>02</span> المحفظة <b>↙</b></button>
-            <button class="demo-choice" type="button" role="tab" aria-selected="false" data-view="topup"><span>03</span> تعبئة الهاتف <b>↙</b></button>
-            <button class="demo-choice" type="button" role="tab" aria-selected="false" data-view="invite"><span>04</span> الإحالات <b>↙</b></button>
+    <section class="corp-section soft" id="about">
+      <div class="corp-wrap">
+        <div class="corp-section-head">
+          <span class="corp-eyebrow">نبذة عن Reward</span>
+          <h2>تجربة مكافآت<br><em>بخطوات واضحة.</em></h2>
+          <p>يجمع التطبيق بين اكتشاف الأنشطة الرقمية ومتابعة النقاط وطلب المكافآت، ضمن تجربة موجهة للمستخدمين في المغرب.</p>
+        </div>
+        <div class="corp-grid">
+          <article class="corp-card"><span class="corp-number">01 / الجمهور</span><h3>السوق المغربي</h3><p>يركز Reward على المستخدمين في المغرب، مع تجربة ومكافآت مرتبطة بتعبئة رصيد الهاتف.</p></article>
+          <article class="corp-card"><span class="corp-number">02 / المنصة</span><h3>تطبيق Android</h3><p>واجهة واحدة لاكتشاف المهام والعروض، ومتابعة النقاط وسجل المعاملات.</p></article>
+          <article class="corp-card"><span class="corp-number">03 / القيمة</span><h3>مكافآت مقابل الإنجاز</h3><p>تُعتمد النقاط بعد التحقق من إنجاز النشاط وفق شروط المهمة أو العرض.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="corp-section" id="how">
+      <div class="corp-wrap">
+        <div class="corp-section-head">
+          <span class="corp-eyebrow">آلية العمل</span>
+          <h2>من العرض إلى <em>المكافأة.</em></h2>
+          <p>رحلة المستخدم داخل Reward تمر بثلاث مراحل أساسية.</p>
+        </div>
+        <div class="corp-grid">
+          <article class="corp-card"><span class="corp-number">الخطوة 01</span><h3>اكتشاف المهام</h3><p>يتصفح المستخدم المهام والعروض المتاحة داخل التطبيق ويختار ما يناسبه.</p></article>
+          <article class="corp-card"><span class="corp-number">الخطوة 02</span><h3>إكمال النشاط والتحقق</h3><p>ينفذ المستخدم متطلبات المهمة، ثم تُراجع نتيجة الإنجاز قبل اعتماد النقاط.</p></article>
+          <article class="corp-card"><span class="corp-number">الخطوة 03</span><h3>استبدال النقاط</h3><p>يستخدم المستخدم رصيده لتقديم طلب مكافأة تعبئة الهاتف وفق الخيارات المتاحة.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="corp-section soft" id="partners">
+      <div class="corp-wrap">
+        <div class="corp-partner">
+          <div>
+            <span class="corp-eyebrow">الشراكات التجارية</span>
+            <h2>لنتعاون في الوصول إلى المستخدمين.</h2>
+            <p>نرحب بالتواصل مع شبكات CPI ومزودي Offerwall وشركاء الإعلانات المهتمين بالسوق المغربي، لدراسة فرص التعاون وإتاحة الحملات المناسبة داخل Reward.</p>
           </div>
-          <div class="demo-preview">
-            <div class="demo-preview-head"><span class="demo-logo">R</span><b>reward.</b><span class="demo-dots">● ● ●</span></div>
-            <div class="demo-preview-content" id="demo-content" aria-live="polite">
-              <div class="preview-kicker">مساحة المهام</div><h3>فرص جديدة بانتظارك.</h3><p>اختر إحدى المهام المتاحة، واطّلع على تفاصيلها قبل البدء.</p>
-              <div class="preview-task"><span class="preview-icon purple">▶</span><span><b>مشاهدة محتوى</b><small>مهمة حسب التوفر</small></span><strong>نقاط</strong></div>
-              <div class="preview-task"><span class="preview-icon blue">✳</span><span><b>استطلاع رأي</b><small>شارك برأيك</small></span><strong>نقاط</strong></div>
-              <div class="preview-task"><span class="preview-icon mint">✓</span><span><b>المهمة اليومية</b><small>افتح التطبيق يومياً</small></span><strong>+6</strong></div>
-            </div>
-            <div class="preview-bottom"><span>⌂ الرئيسية</span><span>▦ المهام</span><span>◉ المحفظة</span><span>☺ حسابي</span></div>
-          </div>
-          <div class="demo-caption"><span class="caption-dot"></span><span>معاينة توضيحية مستوحاة من وظائف التطبيق</span></div>
+          <a class="corp-btn" href="support.html">تواصل معنا <span>↗</span></a>
         </div>
+        <p class="corp-note">تخضع أي شراكة لمراجعة المتطلبات الفنية وشروط مزود الخدمة. لا يعني هذا التعريف وجود تكامل نشط أو حملات متاحة حالياً.</p>
       </div>
     </section>
-
-    <section class="section wrap rewards-section" id="rewards">
-      <div class="reward-copy reveal"><span class="eyebrow">الهدف واضح</span><h2>نقاطك ليست<br>مجرد أرقام<span class="blue-period">.</span></h2><p>تابع رصيدك وسجل معاملاتك، واستخدم النقاط لطلب تعبئة رصيد الهاتف وفق الخيارات المتاحة.</p><a class="inline-link" href="#faq">هل لديك سؤال؟ اطّلع على الإجابات <span>←</span></a></div>
-      <div class="redeem-card reveal"><div class="redeem-top"><span>YOUR REWARD JOURNEY</span><span class="redeem-mark">R.</span></div><div class="redeem-title">من الإنجاز<br>للمكافأة.</div><div class="journey-line"><div class="journey-node done">✓</div><span></span><div class="journey-node done">✦</div><span></span><div class="journey-node current">R</div></div><div class="journey-labels"><span>مهمة</span><span>نقاط</span><span>تعبئة</span></div><div class="redeem-footer"><span>لكل مرحلة قيمتها</span><b>REWARD ↗</b></div><div class="redeem-shape"></div></div>
-    </section>
-
-    <section class="clarity-section">
-      <div class="wrap clarity-wrap">
-        <div class="clarity-title reveal"><span class="eyebrow">تجربة واضحة</span><h2>اعرف أين<br><em>وصلت.</em></h2></div>
-        <div class="clarity-points">
-          <article class="clarity-point reveal"><span>01</span><div><h3>لكل مهمة شروطها</h3><p>اقرأ التفاصيل والمتطلبات قبل المشاركة؛ فقيمة النقاط ومدى توفر المهمة يختلفان من مهمة إلى أخرى.</p></div></article>
-          <article class="clarity-point reveal"><span>02</span><div><h3>النقاط بعد التحقق</h3><p>تحتاج بعض المهام إلى المراجعة قبل اعتماد النقاط وإضافتها إلى رصيدك.</p></div></article>
-          <article class="clarity-point reveal"><span>03</span><div><h3>حافظ على حسابك</h3><p>لا تشارك كلمة المرور أو رموز التحقق مع أي شخص، وتابع معاملاتك من داخل التطبيق.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="download-section wrap" id="download">
-      <div class="download-panel reveal"><div class="download-orb"></div><div class="download-copy"><span class="eyebrow eyebrow-light">هل أنت مستعد للبدء؟</span><h2>اجعل خطوتك<br>القادمة <em>مفيدة.</em></h2><p>اكتشف Reward وتعرّف على طريقة جمع النقاط واستبدالها.</p><span class="download-status"><i></i> رابط تحميل التطبيق سيُضاف قريباً</span></div><div class="download-brand"><div class="download-logo">R</div><b>reward<span>.</span></b><small>MAKE EVERY MOVE COUNT</small></div><span class="panel-star star-one">✳</span><span class="panel-star star-two">✦</span></div>
-    </section>
-
-    <section class="faq-section wrap" id="faq">
-      <div class="faq-heading reveal"><span class="eyebrow">هل تريد معرفة المزيد؟</span><h2>اسأل، وسوف<br><em>تجد الإجابة.</em></h2><p>إجابات مختصرة عن الأسئلة التي قد تخطر في بالك.</p></div>
-      <div class="faq-list reveal">
-        <details><summary>ما هو تطبيق Reward؟ <span>＋</span></summary><p>Reward هو تطبيق للمكافآت يتيح لك اكتشاف المهام والعروض، وجمع النقاط عند إكمال الأنشطة المؤهلة، ثم استخدامها لطلب تعبئة رصيد الهاتف وفق الشروط والخيارات المتاحة.</p></details>
-        <details><summary>كيف يمكنني جمع النقاط؟ <span>＋</span></summary><p>يمكنك جمع النقاط من خلال إكمال المهام والعروض المتاحة داخل التطبيق. تختلف قيمة النقاط ومتطلبات الإنجاز بحسب كل مهمة، وقد يتطلب اعتماد المكافأة التحقق من إتمامها.</p></details>
-        <details><summary>كيف أستخدم النقاط؟ <span>＋</span></summary><p>عندما يصبح رصيدك كافياً، يمكنك تقديم طلب تعبئة من داخل التطبيق، مع تحديد شركة الاتصالات والمبلغ ورقم الهاتف.</p></details>
-        <details><summary>هل جميع المهام متاحة دائماً؟ <span>＋</span></summary><p>لا. يختلف توفر المهام والعروض بحسب توفرها وشروط مزوديها ومدى أهلية المستخدم.</p></details>
-        <details><summary>هل استخدام Reward مجاني؟ <span>＋</span></summary><p>لا يتطلب إنشاء الحساب واستخدام الوظائف الأساسية شراء النقاط. اقرأ شروط كل عرض بعناية، ولا تدفع أي مبلغ لإكمال مهمة إلا إذا كانت الشروط الرسمية واضحة ومعلنة.</p></details>
-      </div>
-    </section>
-
-    <section class="contact-section wrap"><div class="contact-box reveal"><div><span class="eyebrow">الدعم والمساعدة</span><h2>هل لديك استفسار؟<br><em>نحن هنا للمساعدة.</em></h2><p>اطّلع على مركز المساعدة لمعرفة المزيد عن التطبيق.</p></div><a class="button button-blue" href="support.html">مركز المساعدة <b>↗</b></a></div></section>
   </main>
 
-  <footer class="footer wrap">
-    <a class="brand" href="#top"><span class="brand-symbol">R</span><span>reward<span class="brand-period">.</span></span></a>
-    <p>كل خطوة تقرّبك من المكافأة.</p>
-    <div class="footer-links"><a href="#how">طريقة العمل</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="support.html">المساعدة</a><a href="en.html">EN</a><a href="fr.html">FR</a></div>
-    <small>© <span id="year"></span> Reward. جميع الحقوق محفوظة.</small>
+  <footer class="corp-footer corp-wrap">
+    <a class="corp-brand" href="#top"><span class="corp-mark">R</span><span>reward<span>.</span></span></a>
+    <div class="corp-footer-links"><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط</a><a href="support.html">المساعدة والتواصل</a></div>
+    <small>© <span id="year"></span> Reward</small>
   </footer>
-  <button class="back-top" aria-label="العودة للأعلى">↑</button>
-  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
