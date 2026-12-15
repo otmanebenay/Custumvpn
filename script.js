@@ -50,6 +50,25 @@
     });
   });
 
+  const progressBar = document.querySelector('.reading-progress span');
+  const updateReadingProgress = () => {
+    if (!progressBar) return;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+    progressBar.style.width = progress + '%';
+  };
+  window.addEventListener('scroll', updateReadingProgress, { passive: true });
+  window.addEventListener('resize', updateReadingProgress);
+  updateReadingProgress();
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menuButton && nav) {
+      menuButton.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('open');
+      menuButton.focus();
+    }
+  });
+
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();
