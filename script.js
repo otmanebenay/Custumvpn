@@ -1,95 +1,83 @@
 (() => {
-  const menuButton = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('.main-nav');
-  if (menuButton && nav) {
-    menuButton.addEventListener('click', () => {
-      const open = menuButton.getAttribute('aria-expanded') === 'true';
-      menuButton.setAttribute('aria-expanded', String(!open));
-      nav.classList.toggle('open', !open);
+  const menuButton=document.querySelector('.menu-button');
+  const nav=document.querySelector('.navigation');
+  if(menuButton&&nav){
+    menuButton.addEventListener('click',()=>{
+      const open=menuButton.getAttribute('aria-expanded')==='true';
+      menuButton.setAttribute('aria-expanded',String(!open));
+      nav.classList.toggle('open',!open);
     });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      menuButton.setAttribute('aria-expanded', 'false');
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+      menuButton.setAttribute('aria-expanded','false');
       nav.classList.remove('open');
     }));
-    document.addEventListener('click', event => {
-      if (!nav.contains(event.target) && !menuButton.contains(event.target)) {
-        menuButton.setAttribute('aria-expanded', 'false');
+    document.addEventListener('click',event=>{
+      if(!nav.contains(event.target)&&!menuButton.contains(event.target)){
+        menuButton.setAttribute('aria-expanded','false');
+        nav.classList.remove('open');
+      }
+    });
+    document.addEventListener('keydown',event=>{
+      if(event.key==='Escape'){
+        menuButton.setAttribute('aria-expanded','false');
         nav.classList.remove('open');
       }
     });
   }
 
-  const revealItems = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
+  const revealItems=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
           entry.target.classList.add('is-visible');
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
-    revealItems.forEach(item => observer.observe(item));
-  } else {
-    revealItems.forEach(item => item.classList.add('is-visible'));
-  }
+    },{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+    revealItems.forEach(item=>observer.observe(item));
+  }else revealItems.forEach(item=>item.classList.add('is-visible'));
 
-  const backToTop = document.querySelector('.back-to-top');
-  const updateTopButton = () => backToTop?.classList.toggle('visible', window.scrollY > 500);
-  window.addEventListener('scroll', updateTopButton, { passive: true });
-  updateTopButton();
-  backToTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-
-  document.querySelectorAll('.faq-list details').forEach(detail => {
-    detail.addEventListener('toggle', () => {
-      if (detail.open) {
-        document.querySelectorAll('.faq-list details').forEach(other => {
-          if (other !== detail) other.open = false;
-        });
-      }
-    });
-  });
-
-  const progressBar = document.querySelector('.reading-progress span');
-  const updateReadingProgress = () => {
-    if (!progressBar) return;
-    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-    const progress = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
-    progressBar.style.width = progress + '%';
+  const demoViews={
+    tasks:{kicker:'مساحة المهام',title:'فرص جديدة كتسناك.',description:'اختار من المهام المتاحة وشوف التفاصيل قبل ما تبدأ.',rows:[['▶','purple','مشاهدة محتوى','مهمة حسب التوفر','نقاط'],['✳','blue','استطلاع رأي','شارك بوجهة نظرك','نقاط'],['✓','mint','المهمة اليومية','افتح التطبيق يومياً','+6']]},
+    wallet:{kicker:'محفظتك',title:'رصيدك واضح قدامك.',description:'تابع النقاط المتاحة والمحجوزة، وراجع سجل المعاملات ديالك.',balance:true,rows:[['↗','blue','النقاط المتاحة','رصيدك الحقيقي داخل الحساب','—'],['◷','purple','النقاط المحجوزة','في انتظار التحقق','—'],['▤','mint','سجل المعاملات','راجع حركة النقاط','عرض']]},
+    topup:{kicker:'مكافأتك',title:'قرب تعبئة هاتفك.',description:'اختار شركة الاتصالات، دخل رقم الهاتف والمبلغ، وقدم طلب التعبئة من التطبيق.',operators:true,rows:[['●','blue','اتصالات المغرب','اختيار شركة الاتصالات',''],['●','mint','Orange','اختيار شركة الاتصالات',''],['●','purple','inwi','اختيار شركة الاتصالات','']]},
+    invite:{kicker:'شارك التجربة',title:'خلي صحابك يكتاشفو Reward.',description:'شارك كود الدعوة الخاص بك وتابع الإحالات من داخل حسابك.',invite:true,rows:[['↗','blue','كود الدعوة','الكود الحقيقي يظهر في حسابك',''],['＋','mint','الإحالات','تابع الحالات من التطبيق','—']]}
   };
-  window.addEventListener('scroll', updateReadingProgress, { passive: true });
-  window.addEventListener('resize', updateReadingProgress);
-  updateReadingProgress();
-
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && menuButton && nav) {
-      menuButton.setAttribute('aria-expanded', 'false');
-      nav.classList.remove('open');
-      menuButton.focus();
-    }
-  });
-
-  const demoContent = {
-    tasks: { label:'01 / اكتشف الفرص', title:'كل يوم، فرصة جديدة.', description:'تصفح المهام المتاحة، اقرأ تفاصيلها، واختر ما يناسبك. تختلف النقاط حسب المهمة وشروطها.', note:'لا تُعتمد النقاط إلا بعد التحقق من إنجاز المهمة.', screen:'<div class="demo-greeting">المهام المتاحة <small>اكتشف فرصك</small></div><div class="demo-task-row"><span class="demo-task-icon blue">▶</span><span><b>مشاهدة فيديو</b><small>مهمة حسب التوفر</small></span><strong>نقاط</strong></div><div class="demo-task-row"><span class="demo-task-icon violet">✦</span><span><b>استطلاع رأي</b><small>شارك بوجهة نظرك</small></span><strong>نقاط</strong></div><div class="demo-task-row"><span class="demo-task-icon cyan">✓</span><span><b>المهمة اليومية</b><small>افتح التطبيق يومياً</small></span><strong>+6</strong></div><div class="demo-screen-foot">تختلف المهام حسب التوفر والأهلية</div>' },
-    wallet: { label:'02 / تابع رصيدك', title:'كل شيء واضح أمامك.', description:'شاهد النقاط المتاحة والمحجوزة، وتابع سجل المعاملات لمعرفة حركة رصيدك.', note:'الأرقام في هذه المعاينة توضيحية وليست بيانات حساب حقيقي.', screen:'<div class="demo-greeting">محفظتي <small>ملخص النقاط</small></div><div class="demo-balance-card"><small>النقاط المتاحة</small><b>— — —</b><span>يظهر رصيدك الحقيقي بعد تسجيل الدخول</span></div><div class="demo-wallet-line"><span>النقاط المحجوزة</span><b>—</b></div><div class="demo-wallet-line"><span>سجل النقاط</span><b>عرض السجل ←</b></div><div class="demo-screen-foot">رصيدك وسجلك في مكان واحد</div>' },
-    topup: { label:'03 / استبدل نقاطك', title:'قرّب المكافأة إليك.', description:'عندما يكون لديك رصيد كافٍ، يمكنك تقديم طلب تعبئة للهاتف واختيار شركة الاتصالات والمبلغ ورقم الهاتف.', note:'طلبات التعبئة تتم معالجتها وفق الإجراءات المتاحة داخل التطبيق.', screen:'<div class="demo-greeting">تعبئة رصيد الهاتف <small>اختر شركة الاتصالات</small></div><div class="demo-operators"><span>اتصالات المغرب</span><span>Orange</span><span>inwi</span></div><div class="demo-form-line"><small>رقم الهاتف</small><b>06 XX XX XX XX</b></div><div class="demo-form-line"><small>مبلغ التعبئة</small><b>ابتداءً من 5 دراهم</b></div><div class="demo-fake-button">متابعة الطلب <span>←</span></div><div class="demo-screen-foot">معاينة توضيحية — لا يتم إرسال طلب</div>' },
-    invite: { label:'04 / شارك الفرصة', title:'خلي أصحابك يكتشفوا Reward.', description:'من حسابك يمكنك مشاركة كود الدعوة الخاص بك مع الأصدقاء، ومتابعة الإحالات من داخل التطبيق.', note:'أي مكافأة إحالة تخضع لشروط البرنامج المعتمدة داخل التطبيق.', screen:'<div class="demo-greeting">دعوة الأصدقاء <small>شارك تجربتك</small></div><div class="demo-invite-card"><span>كود الدعوة الخاص بك</span><b>YOUR CODE</b><small>يظهر كودك الحقيقي داخل حسابك</small></div><div class="demo-invite-stats"><div><b>—</b><small>إجمالي الإحالات</small></div><div><b>—</b><small>الحالات المكتملة</small></div></div><div class="demo-fake-button">مشاركة الدعوة <span>↗</span></div><div class="demo-screen-foot">تابع إحالاتك من حسابك</div>' }
+  const demoContent=document.getElementById('demo-content');
+  const renderDemo=key=>{
+    const item=demoViews[key];
+    if(!item||!demoContent)return;
+    const rows=item.rows.map(row=>'<div class="preview-task"><span class="preview-icon '+row[1]+'">'+row[0]+'</span><span><b>'+row[2]+'</b><small>'+row[3]+'</small></span><strong>'+row[4]+'</strong></div>').join('');
+    let extra='';
+    if(item.balance)extra='<div class="preview-balance"><small>إجمالي النقاط</small><b>— — —</b><span>يظهر رصيدك الحقيقي بعد تسجيل الدخول</span></div>';
+    if(item.operators)extra='<div class="operator-pills"><span>اتصالات المغرب</span><span>Orange</span><span>inwi</span></div><div class="preview-input">رقم الهاتف <b>06 XX XX XX XX</b></div>';
+    if(item.invite)extra='<div class="invite-preview"><small>كود الدعوة الخاص بك</small><b>YOUR CODE</b><span>يظهر كودك الحقيقي داخل حسابك</span></div>';
+    demoContent.innerHTML='<div class="preview-kicker">'+item.kicker+'</div><h3>'+item.title+'</h3><p>'+item.description+'</p>'+extra+rows;
   };
-  document.querySelectorAll('.demo-tab').forEach(button => button.addEventListener('click', () => {
-    const item = demoContent[button.dataset.demo];
-    if (!item) return;
-    document.querySelectorAll('.demo-tab').forEach(tab => {
-      const active = tab === button;
-      tab.classList.toggle('is-active', active);
-      tab.setAttribute('aria-selected', String(active));
+  document.querySelectorAll('.demo-choice').forEach(button=>button.addEventListener('click',()=>{
+    document.querySelectorAll('.demo-choice').forEach(other=>{
+      const active=other===button;
+      other.classList.toggle('selected',active);
+      other.setAttribute('aria-selected',String(active));
     });
-    document.getElementById('demo-label').textContent = item.label;
-    document.getElementById('demo-title').textContent = item.title;
-    document.getElementById('demo-description').textContent = item.description;
-    document.getElementById('demo-note').textContent = item.note;
-    document.getElementById('demo-screen-body').innerHTML = item.screen;
+    renderDemo(button.dataset.view);
   }));
 
-  const year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
+  document.querySelectorAll('.faq-list details').forEach(detail=>detail.addEventListener('toggle',()=>{
+    if(detail.open)document.querySelectorAll('.faq-list details').forEach(other=>{if(other!==detail)other.open=false;});
+  }));
+  const progress=document.querySelector('.scroll-progress span');
+  const backTop=document.querySelector('.back-top');
+  const updateScroll=()=>{
+    const max=document.documentElement.scrollHeight-window.innerHeight;
+    if(progress)progress.style.width=(max>0?window.scrollY/max*100:0)+'%';
+    if(backTop)backTop.classList.toggle('visible',window.scrollY>450);
+  };
+  window.addEventListener('scroll',updateScroll,{passive:true});
+  window.addEventListener('resize',updateScroll);
+  updateScroll();
+  backTop?.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  const year=document.getElementById('year');
+  if(year)year.textContent=new Date().getFullYear();
 })();
