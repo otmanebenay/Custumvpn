@@ -65,3 +65,39 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(hover:none){
   .clarity-card:hover,.button:hover{transform:none;box-shadow:none}
 }
+
+
+/* Interactive product tour inspired by the real Reward app */
+.live-demo{padding-top:88px;padding-bottom:100px}
+.demo-shell{border:1px solid #6f9fe933;border-radius:28px;background:linear-gradient(145deg,#10264a,#091a35);overflow:hidden;box-shadow:0 28px 80px #0003}
+.demo-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:17px;border-bottom:1px solid var(--line);background:#ffffff04}
+.demo-tab{border:1px solid transparent;border-radius:13px;padding:13px 15px;background:transparent;color:#9eb3d1;font-weight:800;cursor:pointer;transition:.25s}
+.demo-tab span{font:700 10px 'DM Sans',sans-serif;opacity:.55;margin-right:8px}
+.demo-tab:hover,.demo-tab.is-active{background:linear-gradient(110deg,#477cff25,#43dbe719);border-color:#6c9dff55;color:#fff}
+.demo-stage{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:40px;padding:42px 48px}
+.demo-copy{max-width:430px}
+.demo-step-label{color:#6edce9;font:700 11px 'DM Sans',sans-serif;letter-spacing:1px}
+.demo-copy h3{font-size:clamp(28px,3vw,39px);line-height:1.35;margin:16px 0 12px}
+.demo-copy>p{color:#a9bad5;line-height:1.9;font-size:16px;margin:0}
+.demo-note{display:flex;align-items:flex-start;gap:10px;margin-top:24px;padding:13px 15px;border-radius:13px;background:#ffffff08;color:#b9cbe3;font-size:12px;line-height:1.7}
+.demo-note>span:first-child{width:20px;height:20px;flex-shrink:0;display:grid;place-items:center;border-radius:50%;background:#4b88ff30;color:#8ab7ff;font-weight:900}
+.demo-screen{width:min(100%,390px);min-height:370px;justify-self:center;padding:17px;border:7px solid #253e64;border-radius:30px;background:#f8fbff;color:#15294a;box-shadow:0 25px 65px #0006;transform:rotate(2deg);transition:transform .35s}
+.demo-screen:hover{transform:rotate(0) translateY(-5px)}
+.demo-screen-top{display:flex;align-items:center;gap:8px;font:800 13px 'DM Sans',sans-serif}
+.demo-app-logo{width:27px;height:27px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(135deg,#4d83ff,#43dbe7);color:white;font-size:16px}
+.demo-screen-dots{margin-right:auto;color:#9aaac0;letter-spacing:3px}
+.demo-screen-body{padding:18px 2px 3px;animation:demoIn .35s ease}
+.demo-greeting{font-size:18px;font-weight:900;margin-bottom:16px}
+.demo-greeting small{display:block;color:#8b9bb1;font-size:11px;font-weight:500;margin-top:4px}
+.demo-task-row{display:flex;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid #e8edf5}
+.demo-task-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:11px}
+.demo-task-icon.blue{background:#e8f0ff;color:#477cff}.demo-task-icon.violet{background:#f0eaff;color:#8965d7}.demo-task-icon.cyan{background:#e3fbfa;color:#1aa7a6}
+.demo-task-row>span:nth-child(2){display:grid;gap:3px;font-size:12px}.demo-task-row small{color:#91a0b4;font-size:10px}.demo-task-row strong{margin-right:auto;color:#2686c9;font-size:11px}
+.demo-screen-foot{margin-top:17px;text-align:center;color:#8a9ab0;font-size:10px}
+.demo-balance-card{padding:20px;border-radius:17px;background:linear-gradient(125deg,#3978f5,#43c9dc);color:white}
+.demo-balance-card small,.demo-balance-card span{display:block;font-size:10px;color:#e5faff}.demo-balance-card b{display:block;font:800 29px 'DM Sans',sans-serif;margin:9px 0}.demo-wallet-line{display:flex;justify-content:space-between;padding:15px 2px;border-bottom:1px solid #e8edf5;font-size:12px}.demo-wallet-line b{color:#3978ed}
+.demo-operators{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.demo-operators span{padding:9px 11px;border:1px solid #dce5f2;border-radius:10px;font-size:10px;font-weight:800}.demo-form-line{display:grid;gap:5px;padding:12px 13px;margin-top:9px;border:1px solid #e3eaf3;border-radius:11px}.demo-form-line small{color:#91a0b4;font-size:10px}.demo-form-line b{font-size:12px}.demo-fake-button{display:flex;justify-content:space-between;align-items:center;margin-top:13px;padding:13px 15px;border-radius:11px;background:linear-gradient(110deg,#477cff,#37c9df);color:white;font-size:12px;font-weight:800}
+.demo-invite-card{padding:17px;border-radius:15px;background:#edf4ff;text-align:center;display:grid;gap:8px}.demo-invite-card span,.demo-invite-card small{font-size:10px;color:#8294ad}.demo-invite-card b{font:900 23px 'DM Sans',sans-serif;letter-spacing:3px;color:#3978ed}.demo-invite-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.demo-invite-stats div{padding:13px;border:1px solid #e5ebf4;border-radius:12px;display:grid;text-align:center;gap:4px}.demo-invite-stats b{font:800 20px 'DM Sans',sans-serif;color:#3978ed}.demo-invite-stats small{font-size:9px;color:#8294ad}
+.demo-disclaimer{text-align:center;color:#8198ba;font-size:11px;margin:0;padding:0 15px 20px}
+@keyframes demoIn{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.live-demo{padding-top:65px;padding-bottom:70px}.demo-tabs{grid-template-columns:repeat(2,1fr);padding:11px}.demo-tab{padding:12px 8px;font-size:13px}.demo-stage{grid-template-columns:1fr;gap:27px;padding:28px 20px}.demo-copy{max-width:none}.demo-copy h3{font-size:29px}.demo-copy>p{font-size:14px}.demo-screen{width:min(100%,340px);min-height:350px;transform:none}.demo-disclaimer{font-size:10px;padding-inline:20px}}
